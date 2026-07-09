@@ -27,21 +27,22 @@ This project demonstrates best practices in embedded systems, specifically utili
 
 ## 🔌 Pin Configuration & Wiring
 
-1. Nucleo Receiver (Placed outside the meeting room)
-|  Component  | STM32 Pin | Peripheral / Function | Notes                                       |
-|-------------|-----------|-----------------------|---------------------------------------------|
-|Buzzer Signal|`PE9`      |`TIM1_CH1` (PWM)       |Connect through a small resistor if required.|
-|Bluetooth TX |`PA3`      |`USART2_RX`            |STM32 receives data here.                    |
-|Bluetooth RX |`PD5`      |`USART2_TX`            |STM32 transmits data here (optional).        |           
-|Status LED   |`LD67_Pin` |`GPIO_Output`          |Toggles on successful Bluetooth command.     |
+### 1. Nucleo Receiver (Placed outside the meeting room)
+| Component | STM32 Pin | Peripheral / Function | Notes |
+| :--- | :--- | :--- | :--- |
+| **Buzzer Signal** | `PE9` | `TIM1_CH1` (PWM) | Connect through a small resistor if required. |
+| **Bluetooth TX** | `PA3` | `USART2_RX` | STM32 receives data here. |
+| **Bluetooth RX** | `PD5` | `USART2_TX` | STM32 transmits data here (optional). |
+| **Status LED** | `LD67_Pin` | `GPIO_Output` | Toggles on successful Bluetooth command. |
 
-2. Discovery Transmitter (STM32F429I-DISC1 - Kept on the host's desk)
-|    Component    | STM32 Pin | Peripheral / Function | Notes                                          |
-|-----------------|-----------|-----------------------|------------------------------------------------|
-|User Button (B1) |`PA0`      |`GPIO_Input`           |Triggers the '1' payload to be sent.            |
-|Status LED       |`GND`      |`GPIO_Output`          |Green LED. Illuminates while the button is held.|
-|Bluetooth TX     |`PD2`      |`USART5_RX`            |STM32 receives data here (typically `PD2`).     |
-|Bluetooth RX     |`PC12`     |`USART5_TX`            |STM32 transmits data here (typically `PC12`).   | 
+### 2. Discovery Transmitter (STM32F429I-DISC1 - Kept on the host's desk)
+| Component | STM32 Pin | Peripheral / Function | Notes |
+| :--- | :--- | :--- | :--- |
+| **User Button (B1)** | `PA0` | `GPIO_Input` | Triggers the '1' payload to be sent. |
+| **Bluetooth TX** | `PD2` | `USART5_RX` | STM32 receives data here (typically `PD2`). |
+| **Bluetooth RX** | `PC12` | `USART5_TX` | STM32 transmits data here (typically `PC12`). | 
+| **Status LED** | `GND` | `GPIO_Output` | Green LED. Illuminates while the button is held. |
+
 (Note: Ensure the Bluetooth modules share a common GND with their respective STM32 boards and are powered with the correct voltage, usually 3.3V or 5V depending on your module's breakout board).
 
 ---
