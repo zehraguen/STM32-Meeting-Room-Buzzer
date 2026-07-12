@@ -8,10 +8,10 @@ This project demonstrates best practices in embedded systems, specifically utili
 
 ## 🚀 Features
 
-- **Wireless Microcontroller Communication: Receives commands from an STM32F429I-DISC1 via paired HC-08 Bluetooth modules.
-- **Hardware PWM Audio: Uses Advanced Timer 1 (`TIM1`) to generate clean 50% duty cycle square waves for a passive buzzer.
-- **Dynamic Pitch Control: Real-time frequency adjustments using Auto-Reload Preload (ARPE) and shadow registers.
-- **Non-Blocking Architecture: UART interrupts are kept blindingly fast (only updating flags), while the heavy lifting and delays happen safely inside the main loop.
+- **Wireless Microcontroller Communication: Receives commands from an STM32F429I-DISC1 via paired HC-08 Bluetooth modules.**
+- **Hardware PWM Audio: Uses Advanced Timer 1 (`TIM1`) to generate clean 50% duty cycle square waves for a passive buzzer.**
+- **Dynamic Pitch Control: Real-time frequency adjustments using Auto-Reload Preload (ARPE) and shadow registers.**
+- **Non-Blocking Architecture: UART interrupts are kept blindingly fast (only updating flags), while the heavy lifting and delays happen safely inside the main loop.**
 
 ---
 
